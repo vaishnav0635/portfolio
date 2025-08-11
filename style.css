@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Mozilla Headline", sans-serif;
+}
+.main{
+    background-image: url(./images/WhatsApp\ Image\ 2025-08-01\ at\ 16.37.31_20e0e59d.jpg);
+    width: 100%;
+    height: 600px;
+    background-position: center;
+    background-size: cover;
+}
+.logo{
+    width: 100px;
+    margin: 10px;
+}
+header{
+    position: sticky;
+    top: 0%;
+    z-index: 1;
+    background-color: white;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    height: 60px;
+    padding: 5px;
+    justify-content: space-between;
+    margin: auto;
+}
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 5px;
+    margin: 10px;
+    margin-right: 50px;
+
+}
+ul li a{
+    font-weight: bolder;
+    text-decoration: none;
+}
+ul li a:hover{
+    color: darkgreen;
+}
+
+.info{
+    margin-top: 12%;
+    margin-left: 10%;
+}
+
+.info span{
+    color: darkblue;
+    font-size: 30px;
+}
+
+pre{
+    text-decoration: underline;
+    margin: 10px;
+}
+
+.image{
+    width: 30%;
+    height: 60%;
+    position: absolute;
+    right: 200px;
+    bottom: 25%;
+}
+
+.image img{
+    position: absolute;
+    height: 100%;
+    left: 40%;
+    transform: translate(-55%);
+    transition: left 2s ease;
+}
+
+.image:hover .prsn{
+    left: 55%;
+}
+.box{
+    display: inline-block;
+}
+
+.box img{
+    width: 400px;
+    margin-left: 40px;
+    padding: 10px;
+}
+
+.box img:hover{
+    scale: 1.03;
+    box-shadow: 3px 6px 8px black;
+}
+
+.h2{
+    background-color: rgb(78, 13, 139);
+    color: antiquewhite;
+    text-align: center;
+    margin: 10px;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.col{
+    height: 400px;
+    width: 400px;
+    border: 3px inset brown;
+    background: linear-gradient(to top,rgb(6, 6, 226)50%,rgb(140, 140, 240)50%);
+    background-size: 100% 200%;
+    transition: all 2s;
+}
+
+.col:hover{
+    background-position: left bottom;
+    box-shadow: 2px 3px 4px black;
+}
+
+.col img{
+    width: 300px;
+}
+
+.col h4{
+    text-align: center;
+    text-decoration: underline;
+    color: rgb(196, 4, 4);
+    cursor: pointer;
+    font-size: 20px;
+    margin: 10px;
+}
+
+.col p{
+    text-align: justify;
+    padding: 10px;
+}
+
+form{
+    width: 500px;
+    margin-left: 500px;
+}
+
+.input{
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+}
+
+button{
+    background-color: rgb(22, 117, 117);
+    color: aliceblue;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.cv{
+    background-color: red;
+    color: aliceblue;
+    width: 200px;
+    padding: 5px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 20px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px rgb(247, 20, 4); 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgb(44, 8, 143); 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #0d6f96; 
+}
